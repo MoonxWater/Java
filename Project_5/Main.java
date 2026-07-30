@@ -49,22 +49,22 @@ public class Main {
                 break;
 
             case 2: 
-                System.out.println("\n==== Search Contact ====\n1. Search by name\n2. Search by number");
-                int search_choice = getIntInput("Choice: ");
-                String search_data = getStrInput("Enter seach parameter: ");
+                System.out.println("\n==== Search Contact ====\n1. Search by name\n2. Search by number\n3. Back");
 
-                if (search_choice == 3) 
-                    break;
+                int search_choice = getIntInput("Choice: ");
+
+                if (search_choice == 3) break;
 
                 if (search_choice == 1) {
+                    String search_data = getStrInput("Enter name: ");
                     Contact.findContact("name", search_data);
 
                 } else if (search_choice == 2) {
+                    String search_data = getStrInput("Enter number: ");
                     Contact.findContact("number", search_data);
 
                 } else {
                     System.out.println("Invalid Choice!");
-
                 }
                 break;
 
@@ -73,7 +73,9 @@ public class Main {
 
                 int update_choice = getIntInput("Choice: ");
 
-                String data = getStrInput("Enter contact name/number: ");
+                if (update_choice == 3) break;
+
+                String data = getStrInput("Enter contact name: ");
 
                 if (update_choice == 3)
                     break;
@@ -88,8 +90,6 @@ public class Main {
 
                 } else {
                     System.out.println("Invalid Choice!");
-                    choiceHandler();
-
                 }
                 break;
 
@@ -111,6 +111,7 @@ public class Main {
                 System.out.println("Invalid Input!");
                 break;
         }
+        
         return true;
     }
     

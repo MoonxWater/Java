@@ -43,8 +43,11 @@ public class Main {
         f.swim();
 
         Duck d = new Duck();
+        Flyable d2 = new Duck();
 
         d.fly();
         d.swim();
+        // d2.swim(); // this is wrong
+        d2.fly();
     }
 }
