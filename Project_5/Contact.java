@@ -49,7 +49,7 @@ public class Contact {
     }
 
     public static void rename(String name, String new_name) {
-        if (!doesExist(name)) {
+        if (!contacts.containsKey(name)) {
             System.out.println("Contact does not exist");
             return;
         }
@@ -64,7 +64,7 @@ public class Contact {
     }
 
     public static void updateNumber(String name, String new_number) {
-        if (!doesExist(name)) {
+        if (!contacts.containsKey(name)) {
             System.out.println("Contact does not exist");
             return;
         }
@@ -97,11 +97,5 @@ public class Contact {
         }
         
         System.out.println(name + "-->" + number);
-    }
-
-    public static boolean doesExist(String name) {
-        if (contacts.containsKey(name)) return true;
-
-        return false;
     }
 }

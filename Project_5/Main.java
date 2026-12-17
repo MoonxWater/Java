@@ -27,7 +27,6 @@ public class Main {
         } catch (NumberFormatException e) {
             System.out.println("Invalid Input!");
             return getIntInput(prompt);
-
         }
     }
 
@@ -77,9 +76,6 @@ public class Main {
 
                 String data = getStrInput("Enter contact name: ");
 
-                if (update_choice == 3)
-                    break;
-
                 if (update_choice == 1) {
                     String new_name = getStrInput("Enter new name: ");
                     Contact.rename(data, new_name);
@@ -111,7 +107,7 @@ public class Main {
                 System.out.println("Invalid Input!");
                 break;
         }
-        
+
         return true;
     }
     
@@ -125,6 +121,7 @@ public class Main {
 
             System.out.println();
         }
+
         sc.close();
     }
 }

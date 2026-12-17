@@ -1,0 +1,6 @@
+Hello
+This is a random text file to test.
+I am Seraj Muneer Faridy.
+    I am testing File Handling in Java.
+
+.
